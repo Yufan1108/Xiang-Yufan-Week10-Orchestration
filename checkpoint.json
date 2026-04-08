@@ -1,0 +1,12 @@
+{
+  "research": {
+    "data": "[MOCK] Research notes for 'artificial intelligence in healthcare'. Set OPENAI_API_KEY for live CrewAI output.",
+    "timestamp": "2026-04-08T10:42:34.393466+00:00",
+    "status": "completed"
+  },
+  "analysis": {
+    "data": "[MOCK] Analysis report generated from research data: [MOCK] Research notes for 'artificial intelligence in healthcare'. Set OPENAI_API_KEY for live CrewAI output.",
+    "timestamp": "2026-04-08T10:42:34.396308+00:00",
+    "status": "completed"
+  }
+}
